@@ -1,0 +1,1 @@
+GTKML application elements are represented by the runtime as GTK+ objects(widgets) or special GTKML evaluable objects(Python, If node, For node etc.). They are able to define them in an XML document.
