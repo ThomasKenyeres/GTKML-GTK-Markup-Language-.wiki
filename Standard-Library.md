@@ -7,7 +7,7 @@ You can access its specially named instance '_' from an integrated python snippe
 
 If you want to access/refer to an element with id='e1', then you should type:
 
-'''python
+```python
 _('#e1')
-'''
+```
 It will return a reference to the certain object, you linked with that ID.
